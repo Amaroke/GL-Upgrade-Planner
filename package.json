@@ -38,6 +38,8 @@
     "vitest": "^5.1.2"
   },
   "overrides": {
-    "@grpc/grpc-js": "^1.14.5"
+    "@grpc/grpc-js": "^1.14.5",
+    "minimatch@^9": "^11.0.12",
+    "tar": "^8.1.5"
   }
 }
